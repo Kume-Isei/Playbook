@@ -1,0 +1,27 @@
+@import './theme.css';
+*{box-sizing:border-box}
+body,h1,h2{margin:0}
+h1{font-size:26px;letter-spacing:-1px}
+h2{font-size:15px}
+button,input,textarea,select,dialog,.sheet,.search{
+  font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);
+  border-radius:9px;padding:9px 12px;min-width:0;max-width:100%;
+}
+button,select{cursor:pointer;font-weight:550;font-size:13px}
+button,.line,.faces,.avatar,.symbol{display:flex;align-items:center;gap:7px}
+button{justify-content:center;transition:background .15s,border-color .15s}
+button:hover:not(:disabled),select:hover{border-color:var(--accent);background:var(--panel)}
+button:disabled{cursor:wait;opacity:.65}
+button.primary,button.primary:hover:not(:disabled){background:#5942cf;color:white;border-color:transparent}
+button.primary:hover{filter:brightness(1.13)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+svg{flex:none}
+h2,strong,article,.tag,.chip,p{overflow-wrap:anywhere}
+.subtle,.small,time,footer,.stats,.icon,.foot,.drop-hint,.handle{color:var(--muted)}
+.small,time,footer,.stats,.foot,.priority{font-size:12px}
+.spacer,.modal-head h2{flex:1}
+.icon,.handle{padding:5px;background:transparent;border-color:transparent}
+.danger,.high,.overdue,.problem{color:var(--red)}
+.destructive{background:#b3363e;color:white}
+.problem{padding:12px;background:color-mix(in srgb,var(--red) 9%,transparent);border-radius:10px;flex-wrap:wrap}
+
